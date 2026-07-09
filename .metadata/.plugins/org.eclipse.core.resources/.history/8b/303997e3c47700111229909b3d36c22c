@@ -1,0 +1,44 @@
+package com.moviecatalog.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.moviecatalog.model.Movie;
+import com.moviecatalog.util.MovieDetails;
+
+@Service
+public class MovieCatalogServiceImpl implements IMovieCatalogService{
+	
+	private MovieDetails movieDetails;
+	
+	public MovieCatalogServiceImpl(MovieDetails movieDetails) {
+		super();
+		this.movieDetails = movieDetails;
+	}
+
+	@Override
+	public List<Movie> getAllMovies() {
+		
+		return movieDetails.fetchMovies();
+	}
+
+	@Override
+	public List<Movie> getByGenre(String genre) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Movie> getByLanguage(String language) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Movie getById(int movieId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

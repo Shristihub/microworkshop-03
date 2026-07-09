@@ -1,0 +1,37 @@
+package com.moviebooking.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.moviebooking.model.Booking;
+import com.moviebooking.model.Movie;
+
+@Service
+public class BookingServiceImpl implements IBookingService{
+
+	@Override
+	public Booking bookTicket(int movieId, int noOfTickets) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Booking bookByLanguageAndTitle(String language, String title, int count) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Movie> getByGenre(String genre) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Movie> getAllMovies() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}
